@@ -18,8 +18,5 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Outputs (generated figures and tables)
-outputs/
-
 # Logs
 *.log
