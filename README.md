@@ -1,3 +1,3 @@
-# Entropy-Aware k-Nearest Neighbors (kNN)
+# Entropy-Aware k-Nearest Neighbors (KNN)
 
 This repository contains an implementation of our entropy-aware k-Nearest Neighbors (kNN) classifier that incorporates Shannon entropy to downweight unreliable training samples in mixed-label neighborhoods. The method is evaluated on the Iris dataset (loaded directly from `sklearn.datasets`) and compared against vanilla kNN and distance-weighted kNN. Running `python main.py` reproduces all experiments, including model evaluation, hyperparameter tuning via cross-validation, and visualization of results. All generated figures (confusion matrices, ROC curves, decision-region plots) and result tables are automatically saved to the `outputs/` directory.
